@@ -1,0 +1,24 @@
+{
+  "competition": "The 2026 NeuroGolf Championship",
+  "status": "finished",
+  "final_iteration": "iter192",
+  "submission_ref": 54746455,
+  "public_score": 7414.86,
+  "private_score": 7414.86,
+  "submission_path": "final/submission.zip",
+  "submission_sha256": "17b11ba66f3f53b260add6100504533fd1e323be8244aebb89b345037ea199b3",
+  "canonical_member_count": 400,
+  "runtime": {
+    "numpy": "2.4.4",
+    "onnx": "1.21.0",
+    "onnxruntime": "1.24.4",
+    "onnx-tool": "1.0.1"
+  },
+  "dashboard": "dashboard/dashboard.html",
+  "official_local_data": "raw_data",
+  "notes": [
+    "The final submission is immutable and leaderboard-verified.",
+    "Local audit data does not reproduce hidden leaderboard evaluation.",
+    "External source provenance and third-party identities were intentionally removed."
+  ]
+}
